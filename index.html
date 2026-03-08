@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+
+<html class="light" lang="bn">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Bangladesh Emergency Services Directory</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        body {
+            @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        }
+    </style>
+
+    </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+    <div class="layout-container flex h-full grow flex-col min-h-screen">
+    <!-- Header -->
+<header
+  class="bg-white flex flex-col md:flex-row gap-6 justify-between items-center pl-[75px] pr-[75px] pt-[27px] pb-[27px]">
+
+  <div class="flex justify-center items-center gap-3">
+    <img src="./assets/logo.png" alt="" class="w-[50px]" />
+    <p class="text-[#006747] font-extrabold text-2xl leading-6">
+      Emergency <br />Service
+    </p>
+  </div>
+
+  <div class="flex items-center gap-2 md:gap-4">
+    <div
+      class="flex items-center bg-[#f0f9f6] rounded-full px-4 py-2 gap-2 text-slate-800 font-bold text-sm">
+      <span>0</span>
+      <span class="material-symbols-outlined text-red-500 fill-current">favorite</span>
+    </div>
+
+    <div
+      class="flex items-center bg-[#f0f9f6] rounded-full px-4 py-2 gap-2 text-slate-800 font-bold text-sm">
+      <span>100</span>
+      <span class="material-symbols-outlined text-yellow-500 fill-current">stars</span>
+    </div>
+
+    <button
+      class="flex items-center justify-center rounded-full h-10 px-6 bg-[#00a859] text-white text-sm font-bold gap-2">
+      <span>2 Copy</span>
+    </button>
+  </div>
+
+</header>
+    <section
+      class="bg-gradient-to-r from-[#013223] via-[#006747] to-[#013223] text-center text-white py-10">
+      <img src="./assets/logo-dark.png" class="mx-auto w-20 mb-3" />
+      <h1 class="text-3xl font-extrabold">Emergency Service Directory</h1>
+      <p class="mt-2">
+        Government Emergency Services at Your Fingertip – A Project byGovernment
+        of the People’s Republic of Bangladesh</p>
+    </section>
+         <!-- Card 1 -->
+        <main class="flex-1 flex flex-col lg:flex-row max-w-[1600px] mx-auto w-full gap-8 p-4 md:p-8">
+            <div class="flex-1 flex flex-col gap-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+                   
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 relative group">
+                        <button class="absolute top-6 right-6 text-slate-300 hover:text-red-500">
+                            <span class="material-symbols-outlined">favorite</span>
+                        </button>
+                        <div class="flex flex-col gap-4">
+                            <div class="size-14 bg-red-50 rounded-xl flex items-center justify-center text-red-500">
+                                <span class="material-symbols-outlined text-3xl">emergency_home</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-800">জাতীয় জরুরি সেবা</h3>
+                                <p class="text-sm text-slate-500">National Emergency</p>
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <span class="text-3xl font-bold text-slate-900">999</span>
+                                <span
+                                    class="inline-flex px-3 py-1 bg-slate-100 text-slate-600 text-xs font-bold rounded-full w-fit">সার্বজনীন</span>
+                            </div>
+                            <div class="flex gap-3 mt-2">
+                                <button
+                                    class="flex-1 flex items-center justify-center gap-2 py-3 rounded-xl border border-slate-200 text-slate-600 font-bold text-sm hover:bg-slate-50 transition-colors">
+                                    <span class="material-symbols-outlined text-lg">Copy</span> 
+                                </button>
+                                <button
+                                    class="flex-1 flex items-center justify-center gap-2 py-3 rounded-xl bg-[#00a859] text-white font-bold text-sm hover:bg-[#008f4c] transition-colors">
+                                    <span class="material-symbols-outlined text-lg">Call</span> 
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 relative group">
+                        <button class="absolute top-6 right-6 text-slate-300 hover:text-red-500">
+                            <span class="material-symbols-outlined">favorite</span>
+                        </button>
+                        <div class="flex flex-col gap-4">
+                            <div class="size-14 bg-blue-50 rounded-xl flex items-center justify-center text-blue-500">
+                                <span class="material-symbols-outlined text-3xl">local_police</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-800">পুলিশ</h3>
+                                <p class="text-sm text-slate-500">Police</p>
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <span class="text-3xl font-bold text-slate-900">999</span>
+                                <span
+                                    class="inline-flex px-3 py-1 bg-slate-100 text-slate-600 text-xs font-bold rounded-full w-fit">পুলিশ</span>
+                            </div>
+                            <div class="flex gap-3 mt-2">
+                                <button
+                                    class="flex-1 flex items-center justify-center gap-2 py-3 rounded-xl border border-slate-200 text-slate-600 font-bold text-sm hover:bg-slate-50 transition-colors">
+                                    <span class="material-symbols-outlined text-lg">Copy</span> 
+                                </button>
+                                <button
+                                    class="flex-1 flex items-center justify-center gap-2 py-3 rounded-xl bg-[#00a859] text-white font-bold text-sm hover:bg-[#008f4c] transition-colors">
+                                    <span class="material-symbols-outlined text-lg">Call</span> 
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 relative group">
+                        <button class="absolute top-6 right-6 text-slate-300 hover:text-red-500">
+                            <span class="material-symbols-outlined">favorite</span>
+                        </button>
+                        <div class="flex flex-col gap-4">
+                            <div class="size-14 bg-red-50 rounded-xl flex items-center justify-center text-red-400">
+                                <span class="material-symbols-outlined text-3xl">fire_truck</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-800">ফায়ার সার্ভিস</h3>
+                                <p class="text-sm text-slate-500">Fire Service</p>
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <span class="text-3xl font-bold text-slate-900">999</span>
+                                <span
+                                    class="inline-flex px-3 py-1 bg-slate-100 text-slate-600 text-xs font-bold rounded-full w-fit">ফায়ার</span>
+                            </div>
+                            <div class="flex gap-3 mt-2">
+                                <button
+                                    class="flex-1 flex items-center justify-center gap-2 py-3 rounded-xl border border-slate-200 text-slate-600 font-bold text-sm hover:bg-slate-50 transition-colors">
+                                    <span class="material-symbols-outlined text-lg">Copy</span>
+                                </button>
+                                <button
+                                    class="flex-1 flex items-center justify-center gap-2 py-3 rounded-xl bg-[#00a859] text-white font-bold text-sm hover:bg-[#008f4c] transition-colors">
+                                    <span class="material-symbols-outlined text-lg">Call</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+              
+            <!-- Call History -->
+            <aside class="w-full lg:w-96 flex flex-col gap-6">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                    <div class="flex items-center justify-between mb-6">
+                        <h3 class="font-bold text-slate-900 flex items-center gap-3">
+                            <span class="material-symbols-outlined text-slate-500">Call History</span>
+                        </h3>
+                        <button class="px-6 py-2 rounded-full bg-[#00a859] text-white text-sm font-bold">Clear</button>
+                    </div>
+                </div>
+            </aside>
+        </main>
+      
+</body>
+
+</html>
